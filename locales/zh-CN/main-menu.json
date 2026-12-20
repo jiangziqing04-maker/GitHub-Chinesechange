@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "name": "主进程菜单与系统对话框（全中文版）",
+    "version": "4.0.1",
+    "style": "彻底全中文"
+  },
+  "target": "main",
+  "entries": {
+    "&File": "文件(&F)",
+    "New &repository…": "新建仓库(&R)…",
+    "Add &local repository…": "添加本地仓库(&L)…",
+    "Clo&ne repository…": "克隆仓库(&N)…",
+    "&Options…": "选项设置(&O)…",
+    "E&xit": "退出(&X)",
+
+    "&Edit": "编辑(&E)",
+    "&Undo": "撤销(&U)",
+    "&Redo": "重做(&R)",
+    "Cu&t": "剪切(&T)",
+    "&Copy": "复制(&C)",
+    "&Paste": "粘贴(&P)",
+    "Select &all": "全选(&A)",
+    "&Find": "查找(&F)",
+
+    "&View": "视图(&V)",
+    "&Changes": "更改(&C)",
+    "&History": "历史记录(&H)",
+    "Repository &list": "仓库列表(&L)",
+    "&Branches list": "分支列表(&B)",
+    "Wor&ktrees list": "工作树列表(&K)",
+    "Go to &Summary": "定位到提交摘要(&S)",
+    "H&ide stashed changes": "隐藏暂存的更改(&I)",
+    "Sho&w stashed changes": "显示暂存的更改(&W)",
+    "Toggle &full screen": "切换全屏(&F)",
+    "Reset zoom": "重置缩放",
+    "Zoom in": "放大视图",
+    "Zoom out": "缩小视图",
+    "Expand active resizable": "加宽当前侧边栏",
+    "Contract active resizable": "缩窄当前侧边栏",
+    "&Reload": "重新加载(&R)",
+    "&Toggle developer tools": "切换开发者工具(&T)",
+
+    "&Repository": "仓库(&R)",
+    "P&ush": "推送(&U)",
+    "Force P&ush": "强制推送(&U)",
+    "Force P&ush…": "强制推送(&U)…",
+    "Pu&ll": "拉取(&L)",
+    "&Fetch": "获取(&F)",
+    "&Remove": "移除仓库(&R)",
+    "&Remove…": "移除仓库(&R)…",
+    "&View on GitHub": "在 GitHub 上查看(&V)",
+    "Show in E&xplorer": "在资源管理器中显示(&X)",
+    "Open in GitHub &Copilot": "在 GitHub Copilot 中打开(&C)",
+    "Open &with…": "使用其他编辑器打开(&W)…",
+    "Create &issue on GitHub": "在 GitHub 创建议题(&I)",
+    "New work&tree…": "新建工作树(&T)…",
+    "Repository &settings…": "仓库设置(&S)…",
+
+    "&Branch": "分支(&B)",
+    "New &branch…": "新建分支(&B)…",
+    "&Rename…": "重命名分支(&R)…",
+    "&Delete…": "删除分支(&D)…",
+    "Discard all changes…": "放弃所有更改…",
+    "&Stash all changes…": "暂存所有更改(&S)…",
+    "&Stash all changes": "暂存所有更改(&S)",
+    "&Compare to branch": "与分支对比(&C)",
+    "&Merge into current branch…": "合并到当前分支(&M)…",
+    "Squas&h and merge into current branch…": "压缩并合并到当前分支(&H)…",
+    "R&ebase current branch…": "变基当前分支(&E)…",
+    "Compare on &GitHub": "在 GitHub 上对比(&G)",
+    "View branch on GitHub": "在 GitHub 上查看分支",
+    "Preview pull request": "预览拉取请求",
+    "View &pull request on GitHub": "在 GitHub 查看拉取请求(&P)",
+    "Create &pull request": "创建拉取请求(&P)",
+
+    "&Help": "帮助(&H)",
+    "Report issue…": "反馈问题…",
+    "&Contact GitHub support…": "联系 GitHub 支持(&C)…",
+    "Show User Guides": "查看用户指南",
+    "Show keyboard shortcuts": "查看快捷键",
+    "S&how logs in Explorer": "在资源管理器中查看日志(&H)",
+    "&About GitHub Desktop": "关于 GitHub Desktop(&A)",
+
+    "Add to dictionary": "添加到词典",
+    "Set spellcheck to English": "将拼写检查设为英语",
+    "Set spellcheck to system language": "将拼写检查设为系统语言",
+    "Unrecoverable error": "无法恢复的错误",
+    "Reveal Repository in Finder?": "在文件管理器中显示仓库？",
+    "This repository might be an application.": "该仓库可能包含可执行应用程序。",
+    "Cancel": "取消"
+  },
+  "patterns": [
+    {
+      "note": "动态终端菜单项",
+      "regex": "`O&pen in \\$\\{([a-zA-Z0-9_$]+)\\?\\?\"shell\"\\}`",
+      "replace": "`在 ${$1??\"终端\"} 中打开(&P)`"
+    },
+    {
+      "note": "动态外部编辑器菜单项",
+      "regex": "`&Open in \\$\\{([a-zA-Z0-9_$]+)\\?\\?\"external editor\"\\}`",
+      "replace": "`在 ${$1??\"外部编辑器\"} 中打开(&O)`"
+    },
+    {
+      "note": "动态更新默认分支菜单项",
+      "regex": "`&Update from \\$\\{([a-zA-Z0-9_$]+)\\}`",
+      "replace": "`从 ${$1} 更新(&U)`"
+    },
+    {
+      "note": "切换更改筛选栏",
+      "regex": "\\(([a-zA-Z0-9_$]+)\\?\"Hide\":\"Show\"\\)\\+\" Toggle Chan&ges Filter\"",
+      "replace": "($1?\"隐藏\":\"显示\")+\"更改筛选栏(&G)\""
+    }
+  ]
+}

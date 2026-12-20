@@ -1,0 +1,41 @@
+{
+  "name": "github-chinesechange",
+  "version": "1.0.0",
+  "description": "GitHub Desktop 4.0.1+ 零依赖全中文静态汉化包 + 高对比磨砂视觉与自由配色细调引擎",
+  "type": "module",
+  "bin": {
+    "github-chinesechange": "./bin/cli.mjs",
+    "ghcc": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.mjs",
+    "install-patch": "node ./bin/cli.mjs --install",
+    "restore": "node ./bin/cli.mjs --restore",
+    "status": "node ./bin/cli.mjs --status",
+    "verify": "node ./scripts/verify-dictionaries.mjs && node ./scripts/check-syntax.mjs",
+    "extract": "node ./scripts/extract-strings.mjs",
+    "package": "node ./scripts/build-release.mjs"
+  },
+  "keywords": [
+    "github-desktop",
+    "chinese",
+    "zh-cn",
+    "localization",
+    "i18n",
+    "theme",
+    "frosted-glass",
+    "mica",
+    "acrylic",
+    "electron",
+    "windows"
+  ],
+  "author": "jiangziqing04-maker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiangziqing04-maker/GitHub-Chinesechange.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
